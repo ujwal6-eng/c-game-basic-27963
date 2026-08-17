@@ -1,8 +1,3 @@
 # c-game-basic-27963
 
-AI README generation failed.
-
-## Main File
-```
-src/main.c
-```
+This repository contains boilerplate code for c-game-basic-27963.
