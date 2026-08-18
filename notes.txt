@@ -1,1 +1,12 @@
-Sample notes for c-game-basic-27963.
+c-game-basic-27963 Project Notes
+=================================
+- Multi-game retro console arcade written in C99.
+- Modules:
+  * main.c: Arcade hub & menu interface
+  * utils: Cross-platform input handling (Windows conio / POSIX termios) and ANSI colors
+  * snake: Real-time dynamic snake game
+  * tictactoe: 2-player and AI with Minimax algorithm
+  * hangman: Word challenge with multiple categories & ASCII art
+  * guess_number: Number guessing with temperature hints
+  * rps: Rock Paper Scissors with score stats
+- Build tools supported: GCC, Clang, MSVC, Make, CMake, and build.bat.
